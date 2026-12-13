@@ -1,6 +1,6 @@
 package com.igor.halleycountdown
 
-import android.app.AppWidgetManager
+import android.appwidget.AppWidgetManager
 import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.ComponentName
@@ -27,7 +27,7 @@ class CountdownUpdateReceiver : BroadcastReceiver() {
             val hours = (seconds % 86400) / 3600
             val minutes = (seconds % 3600) / 60
             val value = String.format(
-                Locale.getDefault(), "%d dana\n%02d:%02d", days, hours, minutes
+                Locale.getDefault(), "%d dana\\n%02d:%02d", days, hours, minutes
             )
 
             val manager = AppWidgetManager.getInstance(context)
